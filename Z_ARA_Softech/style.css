@@ -1,0 +1,58 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family:'gill sans' ;
+}
+
+html, body{
+    height:100%;
+    width:100%;
+    margin: 0%;
+    padding: 0%;
+}
+
+.header{
+    height: 10vh;
+    width:100vw;
+    background-color: lightblue;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+#fackhader{
+    height: 10%;
+    width: 100%;
+}
+
+.logo{
+    height: 10vh;
+    width:10vw;
+    border-radius: 50px;
+}
+
+.logo:hover{
+    background-color: rgb(112, 204, 247);
+}
+
+#page1{
+    width: 100vw;
+    height: 90vh;
+    background-color: wheat;
+}
+
+#page1 p{
+    font-size: 20px;
+    text-align: center;
+}
+
+.name{
+    background-color: rgb(0, 217, 255);
+
+    font-size: 30px;
+}
+
+.name:hover{
+    background-color:rgb(20, 130, 204);
+}
+
